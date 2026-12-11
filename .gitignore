@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# 环境变量（如需要本地覆盖配置，请勿提交）
+.env
+.env.*
+!.env.example
+
+# 部署临时文件 / 备份
+*.bak
+*.tmp
+paper-ppt-static/
+backups/
+
+# 调试脚本（排查问题时临时生成，不属于正式代码）
+scripts/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
